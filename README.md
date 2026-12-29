@@ -1,4 +1,4 @@
-# Bhoovarah Impex Pvt Ltd — Global Commodity Trading & Sourcing Platform
+# Trade Platform — Global Commodity Trading & Sourcing Blueprint
 
 [![Docker Ready](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)](./docs/04_DOCKER_CONTAINERIZATION_AND_DEVOPS.md)
 [![Next.js 14](https://img.shields.io/badge/Next.js-14%2F15-black?logo=next.js&logoColor=white)](https://nextjs.org)
@@ -51,8 +51,8 @@ Comprehensive technical documentation is prepared in the [`docs/`](./docs) direc
 ### Running via Docker
 ```bash
 # 1. Clone repository
-git clone https://github.com/sahilleolense-lab/bhoovarah-impex.git
-cd bhoovarah-impex
+git clone https://github.com/sahilleolense-lab/trade-platform.git
+cd trade-platform
 
 # 2. Configure environment
 cp .env.example .env
